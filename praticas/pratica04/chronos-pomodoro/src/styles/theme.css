@@ -1,0 +1,129 @@
+/*
+🎨 Estrutura de cores do projeto
+
+🔹 Cores Dinâmicas (mudam entre os temas claro/escuro)
+   - Essas cores se adaptam ao tema escolhido pelo usuário.
+   - Exemplo: `gray-900` será escuro no modo dark e claro no modo light.
+
+🔸 Cores Fixas (não mudam entre os temas)
+   - São usadas para botões, alertas e destaques.
+   - Exemplo: `primary`, `success`, `error` sempre terão os mesmos tons.
+
+📝 Estrutura:
+   - Fundo geral: `gray-900` (dinâmico)
+   - Cards/caixas: `gray-800` (dinâmico)
+   - Bordas/separadores: `gray-700` ou `gray-600` (dinâmico)
+   - Texto principal: `--text-default` (dinâmico)
+   - Texto secundário/placeholders: `--text-muted` (dinâmico)
+   - Hover/ativo: `gray-700` e `gray-600` ou conforme preferir (dinâmico)
+
+🚨 Atenção aos comentários! Eles descrevem cada categoria de cores e sua função.
+*/
+:root {
+  /* 🎭 Tons de Cinza (cores dinâmicas que mudam entre claro/escuro) */
+  --gray-100: #e6e9f0;
+  /* Cinza mais claro (usado para fundos no modo escuro) */
+  --gray-200: #b0b6c2;
+  --gray-300: #243053;
+  --gray-400: #555f7d;
+  --gray-500: #454f6a;
+  --gray-600: #363d56;
+  --gray-700: #272f43;
+  /* Bordas e separadores */
+  --gray-800: #0f1b33;
+  /* Fundo de cartões e áreas destacadas */
+  --gray-900: #1e2535;
+  /* Fundo principal do site */
+
+  /* 🌿 Cores Primárias (cores fixas - NÃO mudam com o tema) */
+  --primary-light: #093f2e;
+  /* Usado para realces suaves */
+  --primary: #051f16;
+  /* Cor principal do projeto */
+  --primary-dark: #023023;
+  /* Usado em hovers e elementos ativos */
+
+  /* 🔗 Links */
+  --link-color: #346353;
+  /* Cor padrão dos links */
+  --link-hover: #0b8a60;
+  /* Cor dos links ao passar o mouse */
+
+  /* 🚦 Alertas (cores fixas, usadas para feedbacks visuais) */
+  --success: #22c55e;
+  /* Indica sucesso (verde) */
+  --warning: #b89d4e;
+  /* Indica alerta (amarelo) */
+  --error: #5f0b0b;
+  /* Indica erro (vermelho) */
+  --info: #103b4e;
+  /* Indica informação (azul) */
+
+  /* 🎨 Texto sobre fundos coloridos (para garantir contraste) */
+  --text-over-primary: #081125;
+  /* Texto sobre fundo primário */
+  --text-over-primary-dark: #474a50;
+  /* Texto sobre variação escura */
+  --text-over-primary-light: #07122b;
+  /* Texto sobre variação clara */
+  --text-over-success: #161d2b;
+  /* Texto sobre fundo sucesso */
+  --text-over-warning: #0c214e;
+  /* Texto sobre fundo alerta */
+  --text-over-error: #a3a9b6;
+  /* Texto sobre fundo erro */
+  --text-over-info: #0c162c;
+  /* Texto sobre fundo informativo */
+
+  /* 📝 Cores do Texto (dinâmicas) */
+  --text-default: #afb3bd;
+  /* Cor padrão do texto */
+  --text-muted: #aab3cc;
+  /* Texto menos importante (placeholders, labels, etc.) */
+
+  /* 🚫 Cores para botões e elementos desativados */
+  --disabled: #404c6e;
+  /* Cor de fundo de elementos desativados */
+  --text-disabled: #72798f;
+  /* Texto de botões ou inputs desativados */
+
+  /* 🔔 Cores do Toastify (notificações) */
+  --toastify-color-light: var(--text-default);
+  --toastify-color-dark: var(--text-default);
+  --toastify-color-info: var(--info);
+  --toastify-color-success: var(--success);
+  --toastify-color-warning: var(--warning);
+  --toastify-color-error: var(--error);
+  --toastify-text-color-light: #121824;
+  --toastify-text-color-dark: #a4b8e6;
+  --toastify-color-progress-light: var(--primary);
+  --toastify-color-progress-dark: var(--primary);
+}
+
+/* 🌞 Modo Claro - Inverte algumas cores para manter o contraste */
+:root[data-theme='light'] {
+  /* Tons de Cinza Invertidos */
+  --gray-100: #0a0f1a;
+  /* Cinza mais escuro */
+  --gray-200: #181f2e;
+  --gray-300: #272f43;
+  --gray-400: #363d56;
+  --gray-500: #454f6a;
+  --gray-600: #555f7d;
+  --gray-700: #aab3cc;
+  --gray-800: #cdd3e1;
+  --gray-900: #e6e9f0;
+  /* Fundo principal claro */
+
+  /* 📝 Texto no modo claro */
+  --text-default: #0a0f1a;
+  /* Texto principal no modo claro */
+  --text-muted: #272f43;
+  /* Texto menos importante */
+  /* 🔗 Links no modo claro */
+  --link-color: #145c44;
+  --link-hover: #053b2c;
+  /* 🔔 Toastify no modo claro */
+  --toastify-text-color-light: #a1a4aa;
+  --toastify-text-color-dark: #a0a2a7;
+}
